@@ -9,7 +9,7 @@ Welcome to the Cyber-Security-University wiki contribution guide!
 * [Adding something to an awesome list](#adding-something-to-an-awesome-list)
 * [Updating your Pull Request](#updating-your-pull-request)
 
-## Adding to this list
+## [↑](#table-of-contents) Adding to this list
 
 Please ensure your pull request adheres to the following guidelines:
 
@@ -27,7 +27,7 @@ Please ensure your pull request adheres to the following guidelines:
 
 Thank you for your suggestions!
 
-## Adding something to an awesome list
+## [↑](#table-of-contents) Adding something to an awesome list
 
 If you have something awesome to contribute to an awesome list, this is how you do it.
 
@@ -40,6 +40,6 @@ You'll need a [GitHub account](https://github.com/join)!
 5. Say why you're proposing the changes, and then click on "Propose file change". ![Step 5 - Propose Changes](https://cloud.githubusercontent.com/assets/170270/9402937/7dd0652a-480c-11e5-9138-bd14244593d5.png)
 6. Submit the [pull request](https://help.github.com/articles/using-pull-requests/)!
 
-## Updating your Pull Request
+## [↑](#table-of-contents) Updating your Pull Request
 
 Sometimes, a maintainer of this list will ask you to edit your Pull Request before it is included. This is normally due to spelling errors or because your PR didn't match the awesome-\* list guidelines.
