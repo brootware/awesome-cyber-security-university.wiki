@@ -1,6 +1,6 @@
 Welcome to the Cyber-Security-University wiki contribution guide!
 
-**Your pull request should have a useful title. Please carefully read everything in [Adding to this list](#adding-to-this-list).**
+**Your pull request should have a useful title. Please carefully read everything in [Adding to this list](#adding-to-this-list). Make sure it is also accessible without any paywall that focuses on learn by doing type of style.**
 
 ## Table of Contents
 
