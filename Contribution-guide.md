@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 Please ensure your pull request adheres to the following guidelines:
 
 - Read [the awesome manifesto](https://github.com/sindresorhus/awesome/blob/master/awesome.md) and ensure your list complies.
